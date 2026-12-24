@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://circuitchairmanvault.github.io/kcd2-save-editor/sitemap.xml
